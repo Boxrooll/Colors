@@ -1,0 +1,80 @@
+
+h1 {
+  background-color: #f0381d;
+  color: navy;
+  padding: 10px;
+}
+
+h2.Over {
+  background-color: #f4a530;
+  color: #90ffbd;
+  padding: 10px;
+}
+
+h3.The {
+  background-color: #ffff4d;
+  color: #8b6d00;
+  padding: 10px;
+}
+
+h4.Rainbow {
+  background-color: #2e6e1f;
+  color: #f165c2;
+  padding: 10px;
+}
+
+h5.Way {
+  background-color: #0000ff;
+  color: #b4b4ff;
+  padding: 10px;
+}
+
+h6.Up {
+  background-color: #470d57; 
+  color: #ffbfa6;
+  padding: 10px;
+}
+
+p.High {
+  background-color: #eba6eb;
+  color: #eab4ff;
+  padding: 10px;
+}
+
+
+ol {
+  margin-left: 30px;
+  font-size: 1.2em;
+}
+
+ol li {
+  margin-bottom: 10px;
+}
+
+
+ol li:nth-child(1) {
+  color: deeppink;
+}
+
+ol li:nth-child(1) span {
+  color: lightpink;
+  background-color: #fff;
+  border: 3px solid darkgreen;
+  display: inline-block;
+  padding: 2px 8px;
+}
+
+ol li:nth-child(2) {
+  color: black;
+}
+
+ol li:nth-child(3) {
+  color: #401f00;
+}
+
+ol li:nth-child(3) span {
+  background-color: #f4c998;
+  border: 3px solid darkgreen;
+  display: inline-block;
+  padding: 2px 8px;
+}
